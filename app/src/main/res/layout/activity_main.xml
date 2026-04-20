@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MENU CHÍNH"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/btnFunc1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chức năng 1: Chu vi và Diện tích" />
+
+    <Button
+        android:id="@+id/btnFunc2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chức năng 2: Danh sách Tỉnh/TP" />
+
+    <Button
+        android:id="@+id/btnFunc3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chức năng 3: Du lịch Nha Trang" />
+
+    <Button
+        android:id="@+id/btnFunc4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chức năng 4: Thông tin cá nhân" />
+</LinearLayout>
